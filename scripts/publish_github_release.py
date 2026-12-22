@@ -2,6 +2,7 @@
 import hashlib,json,os,subprocess,sys,threading,time
 from pathlib import Path
 import requests
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT=Path(__file__).resolve().parent.parent
 REPO='seungyun03/hancom-assistant'
@@ -56,11 +57,12 @@ Windows 10/11 64비트와 Windows용 한컴 한글이 필요합니다. Python·O
     elif not release['draft']:
         raise RuntimeError('Release already published; refusing to replace assets.')
     upload=release['upload_url'].split('{')[0]
-    for path in assets:
-        existing=next((a for a in call('GET',release['assets_url']) if a['name']==path.name),None)
+    existing_assets=call('GET',release['assets_url'])
+    def upload_one(path):
+        existing=next((a for a in existing_assets if a['name']==path.name),None)
         digest='sha256:'+verified[path.name]
         if existing and existing.get('digest')==digest and existing['size']==path.stat().st_size:
-            print('Already verified:',path.name,flush=True);continue
+            print('Already verified:',path.name,flush=True);return
         if existing:call('DELETE',existing['url'])
         for attempt in range(3):
             try:
@@ -84,6 +86,8 @@ Windows 10/11 64비트와 Windows용 한컴 한글이 필요합니다. Python·O
                 if attempt==2:raise
                 duplicate=next((a for a in call('GET',release['assets_url']) if a['name']==path.name),None)
                 if duplicate:call('DELETE',duplicate['url'])
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(upload_one,assets))
     final_assets=call('GET',release['assets_url'])
     assert all(any(a['name']==p.name and a.get('digest')=='sha256:'+verified[p.name] for a in final_assets) for p in assets)
     published=call('PATCH',release['url'],json={'draft':False,'body':body})
