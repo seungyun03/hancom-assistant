@@ -7,6 +7,7 @@ user_data/
 output/
 build/
 *.exe
+!/HancomAssistant.exe
 launcher_error.log
 
 # Local paperwork, purchase evidence, and account screenshots
