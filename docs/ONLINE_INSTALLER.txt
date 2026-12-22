@@ -1,0 +1,64 @@
+온라인 설치판
+
+다운로드 페이지
+https://iialab.taileb48d1.ts.net/hancom-assistant/
+
+설치 EXE
+https://iialab.taileb48d1.ts.net/hancom-assistant/HancomAssistant-Setup.exe
+
+로컬 배포 파일: dist/HancomAssistant-Online/HancomAssistant-Setup.exe
+EXE 약 2.2MB. 설치할 때 약 7.86GB를 HTTPS로 다운로드합니다.
+받는 사람에게는 EXE 하나 또는 다운로드 페이지 링크만 전달하면 됩니다.
+Windows용 한컴 한글이 필요하며, Python/Ollama/API 키는 필요하지 않습니다.
+설치 이후 AI 요청은 PC 내부에서 처리합니다.
+
+운영
+- 서버: 랩실 iialab / 내부 192.168.68.170 / SSH Tailscale 100.123.46.106:22.
+- 공개 파일: /home/neoyoon03/hancom-assistant-downloads/
+- Tailscale Funnel 443의 /hancom-assistant 전용 경로로 공개합니다.
+- 기존 서비스의 루트 및 8443/10000 경로는 보존합니다.
+- 서버와 Tailscale Funnel이 켜져 있어야 신규 설치가 가능합니다.
+- 대용량 다운로드 속도는 서버와 Funnel/네트워크 상황에 영향을 받습니다.
+- 비밀번호와 SSH 키는 설치판/웹페이지에 포함하지 않습니다.
+- 이 다운로드 경로만 중단할 때:
+  sudo tailscale funnel --https=443 --set-path=/hancom-assistant /home/neoyoon03/hancom-assistant-downloads off
+  포트 전체의 Funnel을 끄면 다른 공개 서비스에도 영향을 주므로 사용하지 않습니다.
+
+빌드·업로드
+python scripts/build_online_installer.py
+python scripts/lab_server.py --command-file scripts/deploy_online_payload.py
+SSH 비밀번호는 터미널에서만 입력합니다. 파일에 저장하지 않습니다.
+설치판은 버전별 고정 경로와 파일별 SHA-256을 내장합니다.
+동일 버전 경로의 파일을 덮어쓰지 않습니다.
+기존 릴리스도 해당 EXE의 재설치를 위해 유지합니다.
+공식 모델/실행기 원본을 서버가 직접 받을 수 있으면 사용하고 SHA-256을 확인합니다.
+그 외 파일은 명시된 배포 목록만 전송합니다.
+
+검증
+python scripts/verify_online_public.py
+  공인 DNS 주소에 직접 TLS 연결하여 내부 Tailscale DNS를 우회합니다.
+  EXE와 작은 파일은 전체 SHA-256, 큰 파일은 앞/뒤 범위와 총 크기를 검증합니다.
+  큰 파일의 전체 SHA-256은 서버 배포 과정에서 별도로 확인합니다.
+python scripts/verify_online_install.py
+  실제 온라인 설치 EXE로 모든 파일 다운로드·설치 후 전체 SHA-256을 확인합니다.
+  설치된 앱의 서식 로딩과 두 로컬 AI 모델을 실행합니다.
+  이 설치 테스트는 PC의 일반 DNS를 사용하므로 공인 경로 확인과 구분합니다.
+
+결과 파일
+build/installer/deployment.json
+build/installer/online-public-verification.json
+build/installer/online-install-verification.json
+
+최종 검증 결과
+- 공개 HTTPS 주소 두 곳에서 페이지 응답 확인.
+- 공개 경로에서 설치 EXE 전체 해시 및 배포 파일 158개의 전체/범위 접근 확인.
+- 서버에 게시된 배포 파일 158개 전체 SHA-256 일치.
+- 실제 온라인 설치 EXE가 모든 파일을 다운로드·설치하고 전체 SHA-256 일치.
+- 설치된 앱에서 서식 21개 로딩, 임베딩 및 문장 생성 모델 응답 확인.
+- 기존 실행 프로세스가 남아 있던 첫 설치 시도는 중단됨.
+  검증용 프로세스를 종료한 뒤 재시도하여 통과. 첫 실패 로그도 보존.
+
+사용하는 설치기 기능
+https://jrsoftware.org/inno-setup/documentation/topic_filessection.htm
+공개 경로 설정
+https://tailscale.com/docs/reference/tailscale-cli/funnel

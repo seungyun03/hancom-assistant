@@ -1,0 +1,3332 @@
+[
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 0,
+    "text": "[서식 2-1]"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 1,
+    "text": "(제 품 규 격 서)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 2,
+    "text": "제품명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 4,
+    "text": "회사명:"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 8,
+    "text": "1. 제품명의 개요"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 9,
+    "text": "1.1 적용범위"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 11,
+    "text": "1.2 특징"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 12,
+    "text": "1.2.1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 15,
+    "text": "2. 규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 16,
+    "text": "2.1 제원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 18,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 19,
+    "text": "물품목록번호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 20,
+    "text": "모델명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 21,
+    "text": "세부 사양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 25,
+    "text": "1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 32,
+    "text": "2.2 품질기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 33,
+    "text": "적용자재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 34,
+    "text": "시험항목"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 35,
+    "text": "적용기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 36,
+    "text": "시험방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 41,
+    "text": "※ 제품은 상기 품질기준을 포함, 규격서에 기재한 모든 사항을 만족하며 이외의 사항에 대해서는 보유한 모든 품질인증의 시험기준을 만족해야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 43,
+    "text": "2.3 제품에 적용된 기술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 45,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 46,
+    "text": "인증(등록)번호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 47,
+    "text": "기술명(발명,고안 명칭)/품명(품목)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 48,
+    "text": "발행기관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 49,
+    "text": "비 고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 62,
+    "text": "3. 구성, 재료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 63,
+    "text": "제품을 구성하는 구성품이 관계 법령에 따른 형식승인(KC) 또는 법정의무인·허가 대상 품목일 경우, 반드시 해당되는 승인(인증 또는 허가)된 제품을 사용한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 64,
+    "text": "[총괄표]"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 66,
+    "text": "모델명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 67,
+    "text": "재   료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 68,
+    "text": "자재구성표"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 72,
+    "text": "[주요자재소요량]"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 74,
+    "text": "순"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 75,
+    "text": "번"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 76,
+    "text": "모델명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 77,
+    "text": "규격치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 78,
+    "text": "(mm)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 79,
+    "text": "자재소요량"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 80,
+    "text": "원산지"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 81,
+    "text": "품명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 82,
+    "text": "규격/재질"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 83,
+    "text": "단위"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 84,
+    "text": "수량"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 85,
+    "text": "1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 95,
+    "text": "4. 형태"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 96,
+    "text": "4.1 전체사진"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 97,
+    "text": "4.2 제품구조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 98,
+    "text": "4.3 마감 및 외관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 101,
+    "text": "5. 제조 및 가공"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 104,
+    "text": "6. 기능 및 성능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 105,
+    "text": "6.1 기능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 106,
+    "text": "1) 특허요약"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 107,
+    "text": "2) 특허가 적용된 제품 기능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 109,
+    "text": "6.2 성능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 112,
+    "text": "7. 하자보증: 납품 ‧ 설치일로부터"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 115,
+    "text": "8. 포장 및 표시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 116,
+    "text": "8.1 포장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 117,
+    "text": "8.2 표시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 120,
+    "text": "9. 적용자료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 121,
+    "text": "다음의 자료는 이 규격의 적용을 위해 필수적이다. 발행연도가 표기된 자료는 인용된 판만을 적용하고, 발행연도가 표기되지 않은 자료는 최신판을 적용한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 150,
+    "text": "※ 일반제품 규격서 작성 요령"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 152,
+    "text": "① 규격서는 A4 용지에 한글(HWP) 파일 세로방향으로 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 153,
+    "text": "② 글자크기는 12포인트, 글자체는 휴면명조, 줄간격은 160% 로 할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 155,
+    "text": "항목"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 156,
+    "text": "하위 항목"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 157,
+    "text": "작성 방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 158,
+    "text": "1. (제품명)의"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 159,
+    "text": "개요"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 160,
+    "text": "1.1 적용범위"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 161,
+    "text": "- 신청제품의 일반적·특수적 기능과 용도의 범위를 간단하게 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 162,
+    "text": "1.2 특징"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 163,
+    "text": "- 제품에 적용된 지식재산권(특허, 실용신안, NEP, NET, 녹색기술인증)의 기술사항을 중심으로 주요 특징을 객관적으로 서술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 165,
+    "text": "- 검증되지 않은 성능 데이터 및 추정 결과물은 포함하지 말 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 166,
+    "text": "2. 규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 167,
+    "text": "2.1 제원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 168,
+    "text": "- 물품목록번호(물품분류번호(8자리)+물품식별번호(8자리))와 모델명은 필수적으로 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 170,
+    "text": "- 제품의 세부사양은 자율적인 항목으로 선정하여 작성하되, 조달청 상품정보시스템에서 등록된 규격별 세부 속성값과 일치하도록 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 171,
+    "text": "2.2 품질기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 172,
+    "text": "- 적용자재(구성품)별 “시험항목/신청상최대값/비교가능규격/납품가능 규격”을 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 174,
+    "text": "- “신청상 최대값”은 공인시험기관 또는 자체시험을 통해 산출된 시험항목별 최대 품질규격을 말함"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 176,
+    "text": "- “비교가능 규격”은 KS, 단체표준, 기타 인증 등 비교 가능한 공인된 표준화 품질규격을 말함. (비교기준 없을 시, 작성 생략)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 178,
+    "text": "- “납품가능 규격”은 조달 납품 시, 지속적 품질관리가 가능한 범위의 현실적 품질규격을 말함 (단, 혁신성이 포함된 우수한 품질 필요)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 179,
+    "text": "① KS,단체표준 규격 등에 해당 될 경우 반드시 기준 이상 충족"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 180,
+    "text": "또한, 신청 당시 제품이 관련 인증이 적용된 경우( ex)성능인증, NEP, GR, GS, 환경마크, 고효율에너지기자재, K마크, 건마크, KS 등) 품질에 사용된 모든 기준이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 181,
+    "text": "② 지정 심사와 최종 규격서에 반영 된다는 점에 유의"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 182,
+    "text": "2.3 제품에 적용된 기술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 183,
+    "text": "- 제안된 지식재산권에 해당되는 기술자료의 명칭, 등록번호 등 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 185,
+    "text": "- “기술자료”란 특허, 실용신안, NET, NEP, 녹색기술인증을 말함"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 186,
+    "text": "3. 구성,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 187,
+    "text": "재료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 188,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 189,
+    "text": "- [총괄표]에는 모델별 주요 자재 및 자재구성표를 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 191,
+    "text": "- [주요자재소요량]에는 모델별 주요 재료의 품명, 재질, 규격, 단위, 수량, 원산지를 필수적으로 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 193,
+    "text": "- 특정 재료에 혁신제품 신청 시 제안한 핵심기술이 포함되어 있다면, 그 해당 자재는 반드시 기입할 것."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 194,
+    "text": "4. 형태"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 195,
+    "text": "4.1 전체사진"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 196,
+    "text": "- 규격별 전체사진의 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 197,
+    "text": "4.2 제품구조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 198,
+    "text": "- 각 구성부에 대한 구조 이미지와 기본적인 설명을 상세히 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 200,
+    "text": "- 단, 제품 구조는 제안한 혁신기술에 근거하여 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 201,
+    "text": "4.3 마감 및 외관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 202,
+    "text": "- 제품의 마감 및 외관의 취급 등에 대해 자율적으로 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 203,
+    "text": "5. 제조 및"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 204,
+    "text": "가공"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 205,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 206,
+    "text": "- 제조공정에 관한 현장사진 또는 제조공정표(QC 포함) 등을 활용하여 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 208,
+    "text": "- 제조 및 가공 상에 혁신기술이 적용되었다면, 어떻게 적용되었는지 세부적으로 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 210,
+    "text": "- 직접생산확인기준(중기간경쟁제품일 경우 중기부, 일반제품의 경우 조달청)에 부합되도록 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 211,
+    "text": "6. 기능 및"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 212,
+    "text": "성능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 213,
+    "text": "6.1 기능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 214,
+    "text": "- 혁신제품 신청 시 제안한 모든 적용기술(특허, 실용신안 등)의 등록번호와 명칭을 기재하고, 관련한 세부 기술내용을 상세히 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 215,
+    "text": "6.2 성능 및 시험방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 216,
+    "text": "- 혁신제품 신청 시 제안된 기술을 검증할 수 있는 시험항목·시험기준·시험방법의 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 218,
+    "text": "- 성능은 공인시험 또는 자체시험을 통해 검증이 가능한 항목으로 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 220,
+    "text": "- 모델별 성능이 상이할 경우, 모델별 성능을 별도로 작성 할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 221,
+    "text": "7. 하자보증"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 222,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 223,
+    "text": "- 인명과 관련되는 물품(의료장비, 엘리베이터, 에스컬레이터, 주차설비, 전동기 등)은 3년, 시스템 장비(수처리장비, 보일러, 소각로, 냉난방기, 송풍기, 선박, 역무자동화설비, 변전설비, 신호설비 등)은 2년, 그 외에는 1년으로 하되 업체의 희망에 따라 더 긴 기간으로 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 224,
+    "text": "8. 포장 및"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 225,
+    "text": "표시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 226,
+    "text": "8.1 포장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 227,
+    "text": "- 자체 규정하는 포장의 방법, 포장재질, 치수 등을 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 228,
+    "text": "8.2 표시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 229,
+    "text": "- 자체 규정하는 표시사항, 표시장소, 표시방법 등을 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 231,
+    "text": "- 단, 관련 법률에 따라 표시사항을 의무화할 경우에는 해당 법률에 따른 항목으로 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 232,
+    "text": "9.적용자료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 233,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 234,
+    "text": "- 규격서 작성에 인용된 표준, 규정, 법률, 인증, 인허가 등의 최신화 자료의 번호와 명칭 등을 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 240,
+    "text": "SAMPLE"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 242,
+    "text": "(제품규격서)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 243,
+    "text": "지지력이 향상된 슬라이딩 조립형 울타리"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 245,
+    "text": "회사명: ㈜좋은건설"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 248,
+    "text": "1. 지지력이 향상된 슬라이딩 조립형 울타리의 개요"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 249,
+    "text": "1.1 적용범위"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 251,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 252,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 253,
+    "text": "○ 혁신제품 규격의 일반적, 특수적 기능 및 용도를 적절히 기재하며,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 254,
+    "text": "적용범위는 혁신제품 신청 당시 규격의 범위로 한정하여 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 255,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 256,
+    "text": "이 규격은 공간구분과 경계, 안전을 위해 설치되는 난간시스템에 관한 것으로 지주와 횡대의 이중결합구조와 슬라이딩 고정방식, 회동연결체 전단보강 등의 구조개선을 통해 안전성과 지지력을 향상시켜 보행자의 안전과 편익을 도모하고 미관을 향상시키는 공원, 산책로, 해변, 건축물 울타리, 도로 등에 설치되는 “지지력이 향상된 슬라이딩 조립형 울타리”에 대하여 규정한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 258,
+    "text": "1.2 특징"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 260,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 261,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 262,
+    "text": "○ 혁신제품 신청 시 제안된 지식재산권을 중심으로 기존 일반 제품대비 기능적·성능적 특징요소를 객관적으로 작성 (검증 불가한 데이터는 지양할 것)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 263,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 264,
+    "text": "1.2.1 지주에 횡형부재를 결합 시, 내측중공부로 고정견인부의 일측이 슬라이딩 삽입됨에 따라 현장의 다양한 경사도에 대응하여 횡형부재를 적절한 높이로 손쉽게 설치"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 265,
+    "text": "1.2.2 횡형부재의 단부가 지주의 측면에 면밀히 밀착 고정되어 횡형부재를 관통볼트의 결합력과 결합보강철물의 밀착력에 의해 2중구조로 안전하게 지지"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 266,
+    "text": "1.2.3 다양한 난간대 형상 및 재질에도 어울리게 할 수 있어 다양한 형상 울타리"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 268,
+    "text": "2. 규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 269,
+    "text": "2.1 제원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 271,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 272,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 273,
+    "text": "○ 혁신제품의 규격별(모델별) 물품목록번호(세부품명번호 10자리+식별번호 8자리) 18자리, 모델명, 사양 등의 제원요소를 간단하게 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 274,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 275,
+    "text": "NO"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 276,
+    "text": "물품목록번호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 277,
+    "text": "모델명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 278,
+    "text": "세부 사양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 279,
+    "text": "치수 (mm)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 280,
+    "text": "재질"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 281,
+    "text": "용  도"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 282,
+    "text": "1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 283,
+    "text": "3015200101-00000000"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 284,
+    "text": "A-110"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 285,
+    "text": "W1500×H1200"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 286,
+    "text": "[목재형] 알루미늄+목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 287,
+    "text": "경계용,  보행자방호용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 288,
+    "text": "2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 289,
+    "text": "3015200101-00000000"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 290,
+    "text": "B-111"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 291,
+    "text": "W1500×H1200"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 292,
+    "text": "[목재형] 알루미늄+목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 293,
+    "text": "경계용, 보행자방호용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 295,
+    "text": "2.2 품질기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 297,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 298,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 299,
+    "text": "○ 신청 모델별로 품질기준(규격)을 달리하는 경우, 동일한 품질기준이 적용되는 모델별로 분리하여 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 300,
+    "text": "○ “신청상 최대값”은 공인시험기관 또는 자체시험을 통해 산출된 시험항목별 최대 품질규격을 말함"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 301,
+    "text": "○ “비교가능 규격”은 KS, 단체표준, 기타 인증 등 비교 가능한 공인된 표준화 품질규격을 말함. (비교기준 없을 시, 작성 생략)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 302,
+    "text": "○“납품가능 규격”은 조달 납품 시, 지속적 품질관리가 가능한 범위의 현실적 품질규격을 말함 (단, 혁신성이 포함된 우수한 품질 필요)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 303,
+    "text": "① KS,단체표준 규격 등에 해당 될 경우 반드시 기준 이상 충족"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 304,
+    "text": "또한, 신청 당시 제품이 관련 인증이 적용된 경우( ex)성능인증, NEP, GR, GS, 환경마크,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 305,
+    "text": "고효율에너지기자재, K마크, 건마크, KS 등) 품질에 사용된 모든 기준이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 306,
+    "text": "② 지정 심사와 최종 규격서에 반영 된다는 점에 유의"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 307,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 309,
+    "text": "적용자재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 310,
+    "text": "시험항목"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 311,
+    "text": "(단위)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 312,
+    "text": "신청 상 최대값"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 313,
+    "text": "비교가능 규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 314,
+    "text": "납품가능규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 315,
+    "text": "규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 316,
+    "text": "적용기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 317,
+    "text": "규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 318,
+    "text": "적용기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 319,
+    "text": "규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 320,
+    "text": "적용기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 321,
+    "text": "완제품"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 322,
+    "text": "내충격시험"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 323,
+    "text": "75 kg,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 324,
+    "text": "1.8 m"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 325,
+    "text": "시험성적서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 326,
+    "text": "(19-018664-01-3, KTL)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 327,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 328,
+    "text": "비교기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 329,
+    "text": "없음"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 330,
+    "text": "75 kg,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 331,
+    "text": "1.8 m"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 332,
+    "text": "자사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 333,
+    "text": "제시규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 334,
+    "text": "기계구조용 스테인리스 강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 335,
+    "text": "(STS304TKC)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 336,
+    "text": "인장강도"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 337,
+    "text": "(N/㎟)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 338,
+    "text": "742"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 339,
+    "text": "시험성적서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 340,
+    "text": "(19-018664-01-3, KTL)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 341,
+    "text": "520 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 342,
+    "text": "KS D 3536"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 343,
+    "text": "520 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 344,
+    "text": "KS D 3536"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 345,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 346,
+    "text": "휨강도 (N/㎟)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 347,
+    "text": "127.5"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 348,
+    "text": "시험성적서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 349,
+    "text": "(19-018664-01-3, KTL)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 350,
+    "text": "6 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 351,
+    "text": "KTL B 183"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 352,
+    "text": "50 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 353,
+    "text": "자사 제시규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 355,
+    "text": "※ “제품은 상기 품질 기준을 포함, 규격서 에 기재한 모든 사항을 만족하며 이외의 사항에 대해서는 보유한 모든 품질 인증의 시험 기준을 만족해야 한다. ” 의 문구를 꼭 기재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 357,
+    "text": "2.3 제품에 적용된 기술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 359,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 360,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 361,
+    "text": "○ 혁신제품 지정 당시 제출한 지식재산권(특허, 실용신안, NET, NEP, 녹색기술인증)의 인증번호, 명칭, 발급처 등을 작성 (비고란은 공란으로 둘 것)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 362,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 364,
+    "text": "적용기술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 365,
+    "text": "인증(등록)번호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 366,
+    "text": "기술명(발명,고안명칭)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 367,
+    "text": "발행기관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 368,
+    "text": "비고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 369,
+    "text": "특허"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 370,
+    "text": "제 10-1000000호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 371,
+    "text": "~~~한 기술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 372,
+    "text": "특허청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 374,
+    "text": "실용신안"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 375,
+    "text": "제 20-1000001호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 376,
+    "text": "~~~한 기술"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 377,
+    "text": "특허청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 383,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 384,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 385,
+    "text": "○ 혁신제품 규격별(모델별) 모델명, 규격치수, 주요자재소요량(품명, 재질, 규격, 수량, 원산지) 등을 상세히 기재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 386,
+    "text": "○ 특정 재료에 혁신제품 신청 시 제안한 핵심기술이 포함되어 있다면, 그 해당 자재는 반드시 기입할 것."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 389,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 390,
+    "text": "[총괄표]"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 392,
+    "text": "모    델    명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 393,
+    "text": "재    료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 394,
+    "text": "자  재  구  성  표"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 395,
+    "text": "A-110"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 396,
+    "text": "B-111"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 397,
+    "text": "- 알루미늄"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 398,
+    "text": "- 천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 399,
+    "text": "- 스테인리스 스틸"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 400,
+    "text": "① 지주몸체"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 401,
+    "text": "② 횡대"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 402,
+    "text": "③ 종대"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 403,
+    "text": "④ 브라켓(장착바디부+회동연결구+결합체)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 404,
+    "text": "⑤ 결합보강철물"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 405,
+    "text": "⑥ 관통볼트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 406,
+    "text": "⑦ 결속플레이트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 415,
+    "text": "[주요자재소요량]"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 417,
+    "text": "NO"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 418,
+    "text": "모델명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 419,
+    "text": "규격치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 420,
+    "text": "자재 소요량"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 421,
+    "text": "원산지"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 422,
+    "text": "품명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 423,
+    "text": "재질(모델)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 424,
+    "text": "규격"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 425,
+    "text": "단위"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 426,
+    "text": "수량"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 427,
+    "text": "1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 428,
+    "text": "A-110"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 429,
+    "text": "W1500 x"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 430,
+    "text": "H1200 mm"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 431,
+    "text": "지주몸체"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 432,
+    "text": "HU-001"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 433,
+    "text": "(92×92×2.0T)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 434,
+    "text": "A6063-T5 + 분체도장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 435,
+    "text": "(60㎛ 이상)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 436,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 437,
+    "text": "1.2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 438,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 439,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 440,
+    "text": "횡대"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 441,
+    "text": "38×87"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 442,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 443,
+    "text": "(함수율, 전단강도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 444,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 445,
+    "text": "4.6"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 446,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 447,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 448,
+    "text": "종대1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 449,
+    "text": "38×87"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 450,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 451,
+    "text": "(함수율, 전단강도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 452,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 453,
+    "text": "1.6"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 454,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 455,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 456,
+    "text": "종대2(포스트)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 457,
+    "text": "38×38"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 458,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 459,
+    "text": "(함수율, 전단강도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 460,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 461,
+    "text": "4.8"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 462,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 463,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 464,
+    "text": "종대3"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 465,
+    "text": "38×38"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 466,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 467,
+    "text": "(함수율, 전단강도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 468,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 469,
+    "text": "1.2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 470,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 471,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 472,
+    "text": "브라켓"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 473,
+    "text": "105×100×50"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 474,
+    "text": "ALDC 12 + 분체도장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 475,
+    "text": "(60㎛ 이상)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 476,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 477,
+    "text": "4.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 478,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 479,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 480,
+    "text": "결합보강철물"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 481,
+    "text": "M8"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 482,
+    "text": "(19×19×7.0t)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 483,
+    "text": "STS 304 TKC"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 484,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 485,
+    "text": "4.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 486,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 487,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 488,
+    "text": "관통볼트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 489,
+    "text": "M8"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 490,
+    "text": "(M8×40)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 491,
+    "text": "STS 304 TKC"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 492,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 493,
+    "text": "4.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 494,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 495,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 496,
+    "text": "결속플레이트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 497,
+    "text": "175×125×15.0t"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 498,
+    "text": "SM45C"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 499,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 500,
+    "text": "1.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 501,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 502,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 503,
+    "text": "2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 504,
+    "text": "B-111"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 505,
+    "text": "W1500 x"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 506,
+    "text": "H1200 mm"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 507,
+    "text": "지주몸체"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 508,
+    "text": "HU-001"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 509,
+    "text": "(92×92×2.0T)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 510,
+    "text": "A6063-T5 + 분체도장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 511,
+    "text": "(60㎛ 이상)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 512,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 513,
+    "text": "1.2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 514,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 515,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 516,
+    "text": "횡대"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 517,
+    "text": "38×87"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 518,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 519,
+    "text": "(함수율, 전단강도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 520,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 521,
+    "text": "5.2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 522,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 523,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 524,
+    "text": "종대2(포스트)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 525,
+    "text": "38×38"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 526,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 527,
+    "text": "(함수율, 전단강도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 528,
+    "text": "M"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 529,
+    "text": "4.8"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 530,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 531,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 532,
+    "text": "브라켓"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 533,
+    "text": "105×100×50"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 534,
+    "text": "ALDC 12 + 분체도장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 535,
+    "text": "(60㎛ 이상)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 536,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 537,
+    "text": "8.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 538,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 539,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 540,
+    "text": "결합보강철물"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 541,
+    "text": "M8"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 542,
+    "text": "(19×19×7.0t)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 543,
+    "text": "STS 304 TKC"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 544,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 545,
+    "text": "8.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 546,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 547,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 548,
+    "text": "관통볼트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 549,
+    "text": "M8"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 550,
+    "text": "(M8×40)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 551,
+    "text": "STS 304 TKC"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 552,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 553,
+    "text": "8.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 554,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 555,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 556,
+    "text": "결속플레이트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 557,
+    "text": "175×125×15.0t"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 558,
+    "text": "SM45C"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 559,
+    "text": "EA"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 560,
+    "text": "1.0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 561,
+    "text": "대한"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 562,
+    "text": "민국"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 571,
+    "text": "4. 형태"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 572,
+    "text": "4.1 전체사진"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 574,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 575,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 576,
+    "text": "○ 혁신제품 규격별(모델별) 전체의 외형이 나오는 제품의 이미지를 기입하되, 직접 촬영한 사진이나 2D, 3D로 렌더링한 도면의 사용도 가능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 577,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 579,
+    "text": "A-110"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 580,
+    "text": "B-111"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 585,
+    "text": "4.2 제품구조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 587,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 588,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 589,
+    "text": "○ 혁신제품의 기술적 제안요소를 반영하여 각 특징적인 구성부에 대한 구조 이미지 기입, 구동 설명 등을 상세하게 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 590,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 591,
+    "text": "4.2.1 슬라이딩 결합구조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 592,
+    "text": "지주와 횡대 간 결합방식을 무용접 슬라이딩 조립구조로 설계하여, 다양한 경사도와 급커브길 등 취약한 환경에서의 설치 시공이 용이"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 593,
+    "text": "4.2.2 지지력 강화구조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 594,
+    "text": "지주와 횡대 간 조립 시, 관통볼트 + 결합보강철물 + 심재를 구성함에 따라 결합"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 595,
+    "text": "력과 밀착력이 향상되고 외압으로부터 파손을 방지할 수 있는 효과"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 599,
+    "text": "4.3 마감 및 외관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 601,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 602,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 603,
+    "text": "○  KS 및 단체표준이 존재할 경우 해당 표준에 기재된 규정을 인용하고, 상기 표준이 없을 경우 신청기업 임의 기준으로 하여 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 604,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 605,
+    "text": "4.3.1 울타리 부재는 외관상 거칠지 않고 끝마무리가 양호하여야 하며, 변형, 균열, 터짐 및 용접 모양에 흠 등이 없어야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 606,
+    "text": "4.3.2 볼트 구멍은 일직선상에 볼트가 한번에 관통하도록 제작하여야 한다. 또한, 구멍을 낸 후에 남아 있는 덧살 등을 그라인딩 하여 제거하여야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 607,
+    "text": "4.3.3 가로지지대의 성형 후에 단면이 좌우대칭이고, 터짐, 휨 등의 결함이 없어야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 608,
+    "text": "4.3.4 나사는 표면 처리 후 암나사 또는 수나사를 넣어 돌려 체결이 쉽도록 한다. 또한, 날카로운 모서리 및 덧살을 제거하여야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 609,
+    "text": "4.3.5 모든 부재의 절단면은 그라인딩 하여 덧살을 제거하여야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 613,
+    "text": "5. 제조 및 가공"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 615,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 616,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 617,
+    "text": "○ 제조공정에 관한 현장사진 또는 제조공정표(QC  포함) 등을 활용하여 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 618,
+    "text": "○ 제조 및 가공 상에 혁신기술이 적용되었다면, 어떻게 적용되었는지 세부적으로 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 619,
+    "text": "○ 직접생산확인기준(중기간 경쟁제품일 경우 중기부, 일반제품의 경우 조달청)에 부합되도록 작성할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 620,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 621,
+    "text": "5.1 디자인형울타리의 가공 및 조립은 도면과 동일하게 조립되어야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 622,
+    "text": "5.2 구부림(벤딩) 가공은 용접한 부위가 없어야 하며, 원형이 변경되어서는 안된다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 623,
+    "text": "5.3 파이프의 천공은 드릴 천공이 아닌 프레스 금형에 의한 천공 공법으로 원형이 매끄럽고, 천공으로 인한 파이프의 표면이 손상되지 않고 동일해야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 624,
+    "text": "5.4 디자인형울타리 제작 시, 부재의 접합은 알곤 용접 또는 동등이상의 성능이 인정되는 방법으로 하고, 용접부위는 미려하게 마감하여야 하며, 표면이 변식된 부분은 stain cleaner 처리를 하여 원상복구 하여야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 625,
+    "text": "5.5 알루미늄합금주물의 경우 제작된 목형 및 금형에 의해서 울타리 판넬 및 지주캡 등을 제작한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 626,
+    "text": "5.6 울타리 판넬은 하나의 주물제품으로 제작되어야 하며, 이형 판넬을 제외하고는 용접 등으로 연결하여 제작하여서는 안된다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 628,
+    "text": "<제조 QC공정표>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 630,
+    "text": "공 정 명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 631,
+    "text": "기 호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 632,
+    "text": "작업내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 633,
+    "text": "관리구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 634,
+    "text": "검사 / 관리항목"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 635,
+    "text": "품   질   기   준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 636,
+    "text": "검사/관리"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 637,
+    "text": "방    법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 638,
+    "text": "검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 639,
+    "text": "관리"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 640,
+    "text": "자재입고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 641,
+    "text": "▽"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 642,
+    "text": "자재입고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 644,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 645,
+    "text": "수량확인"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 646,
+    "text": "거래명세표와 같을 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 647,
+    "text": "입고시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 648,
+    "text": "인수검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 649,
+    "text": "◇"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 650,
+    "text": "인수검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 651,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 653,
+    "text": "1.일반목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 654,
+    "text": "E-201(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 655,
+    "text": "계수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 656,
+    "text": "샘플링 검사 및공급업체"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 657,
+    "text": "시험성적서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 658,
+    "text": "접수관리"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 659,
+    "text": "2.일반구조용각형강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 660,
+    "text": "E-202(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 661,
+    "text": "3.알루미늄 및"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 662,
+    "text": "알루미늄합금압출형재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 663,
+    "text": "E-203(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 664,
+    "text": "4.알루미늄합금주물"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 665,
+    "text": "E-204(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 666,
+    "text": "5.다이캐스팅용 알루미늄합금"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 667,
+    "text": "E-205(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 668,
+    "text": "6.일반구조용압연강재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 669,
+    "text": "E-206(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 670,
+    "text": "7.볼트류"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 671,
+    "text": "E-207(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 672,
+    "text": "8.기계구조용스테인리스강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 673,
+    "text": "E-208(자재표준및인수검사표준)에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 674,
+    "text": "절  단"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 675,
+    "text": "◇"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 676,
+    "text": "중간검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 677,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 679,
+    "text": "1.치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 680,
+    "text": "F-201(중간검사표준)에 따른다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 681,
+    "text": "체크검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 682,
+    "text": "n=3, c=0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 683,
+    "text": "동종1회/일"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 684,
+    "text": "성  형"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 685,
+    "text": "◇"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 686,
+    "text": "중간검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 687,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 689,
+    "text": "1.겉모양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 690,
+    "text": "2.모양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 691,
+    "text": "3.치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 692,
+    "text": "F-201(중간검사표준)에 따른다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 693,
+    "text": "체크검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 694,
+    "text": "n=3, c=0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 695,
+    "text": "동종1회/일"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 696,
+    "text": "천  공"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 697,
+    "text": "◇"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 698,
+    "text": "중간검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 699,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 701,
+    "text": "1.치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 702,
+    "text": "F-201(중간검사표준)에 따른다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 703,
+    "text": "체크검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 704,
+    "text": "n=3, c=0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 705,
+    "text": "동종1회/일"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 706,
+    "text": "부품조립"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 707,
+    "text": "◇"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 708,
+    "text": "중간검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 709,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 711,
+    "text": "1.겉모양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 712,
+    "text": "2.조립상태"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 713,
+    "text": "3.치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 714,
+    "text": "F-201(중간검사표준)에 따른다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 715,
+    "text": "체크검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 716,
+    "text": "n=3, c=0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 717,
+    "text": "동종1회/일"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 718,
+    "text": "제품검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 719,
+    "text": "◇"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 720,
+    "text": "제품검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 721,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 723,
+    "text": "1. 겉모양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 724,
+    "text": "2. 치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 725,
+    "text": "3. 도막의 품질시험"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 726,
+    "text": "4. 표시사항"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 727,
+    "text": "D-201(제품검사표준)에 따른다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 728,
+    "text": "체크검사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 729,
+    "text": "n=3, c=0"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 730,
+    "text": "동종1회/일"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 731,
+    "text": "저   장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 732,
+    "text": "▽"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 733,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 735,
+    "text": "○"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 736,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 737,
+    "text": "C-101(창고관리규정)에 따른다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 738,
+    "text": "-"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 743,
+    "text": "6. 기능 및 성능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 744,
+    "text": "6.1 기능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 746,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 747,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 748,
+    "text": "○ 혁신제품 제안 시 제출했던 지식재산권의 기술 범위 내에서 기존제품 대비 우수한 기능을 충실하게 기재하되, 표현의 직관적 효율성을 향상시키기 위해 기능구현 도면을 첨부하거나 기능원리를 도식화하여 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 749,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 750,
+    "text": "6.1.1 특허 제10-1000000호, “~~한 기술의 울타리”"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 751,
+    "text": "1) 기술 설명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 752,
+    "text": "지주에 횡형부재 결합 시, 슬라이딩시켜 고정되게 설치하여 현장의 다양한 경사도에 쉽게 대응하여 적절한 높이와 각도로 손쉽게 설치할 수 있도록 한 슬라이딩 조립형 울타리 구조물"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 753,
+    "text": "2) 기술의 상세 사양"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 755,
+    "text": "구성도"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 756,
+    "text": "상세설명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 758,
+    "text": "① 관통볼트 : 지주의 측면 개구부을 통과하여 AL 지주몸체를 관통"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 759,
+    "text": "② 결합보강철물 : 관통볼트와 나사 결합하여 지주의 슬라이딩 결합구와 밀착"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 760,
+    "text": "③ 회동연결구 : 3차원 회전이 가능한 “구” 형상의 알루미늄 소재 회동체"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 761,
+    "text": "④ 장착바디부 : 회동연결구를 내부에 위치시키며 지주와 밀착하여 고정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 762,
+    "text": "⑤ 고정볼트 : 난간설치 완료 후, 회동연결구가 회전하지 않도록 고정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 765,
+    "text": "3) 기술의 효과"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 768,
+    "text": "6.2 성능 및 시험방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 770,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 771,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 772,
+    "text": "○ 제품의 핵심 성능, 품질, 사용상 안전성과 관련된 시험항목, 품질기준, 시험방법에 대해 상세하게 작성하고, 절차가 복잡하고 세부적인 묘사가 필요한 경우 별도의 그림(시험도, 검사도 등)으로 작성 가능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 773,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 774,
+    "text": "K마크(PB12019-000, PB12019-000) “목재울타리”,“금속제울타리”의 규격 KTL B 183,  KS, 자사제시규격에 따른 시험방법과 품질기준을 만족할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 776,
+    "text": "적용자재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 777,
+    "text": "시험항목(단위)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 778,
+    "text": "품질기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 779,
+    "text": "시험방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 780,
+    "text": "완제품"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 781,
+    "text": "내충격시험"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 782,
+    "text": "이상없을 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 783,
+    "text": "6.2.1항에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 784,
+    "text": "기계구조용 스테인리스 강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 785,
+    "text": "(STS304TKC)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 786,
+    "text": "인장강도(N/㎟)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 787,
+    "text": "520 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 788,
+    "text": "KS D 3536"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 789,
+    "text": "천연목재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 790,
+    "text": "휨강도 (N/㎟)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 791,
+    "text": "50 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 792,
+    "text": "KTL B 183"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 793,
+    "text": "※ 제품은 상기 품질 기준을 포함, 규격서 에 기재한 모든 사항을 만족하며 이외의 사항에 대해서는 보유한 모든 품질 인증의 시험 기준을 만족해야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 796,
+    "text": "6.2.1 내충격시험"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 797,
+    "text": "그림에 표시된 구성 부재를 3스팬으로 조립하고, 적용 네트 및 횡선을 부착한 후 중량 75kg의 모래주머니를 3.5m 길이로 매달아 모래주머니를 네트에서 수평 거리 160cm 떨어진 상태에서 낙하시켜, 네트의 거의 중앙부 위에 충격을 가해서 네트가 부착된 후레임, 횡대 등의 부착부분 파손, 벗겨짐 등을 조사한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 800,
+    "text": "▲ 내충격 시험"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 803,
+    "text": "7. 하자 보증"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 805,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 806,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 807,
+    "text": "○ 제품의 분류가 인명에 관련(3년)되었는지, 시스템 장비(2년)인지, 그외의 경우(1년)인지에 따라 보증기간 및 정책을 적절히 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 808,
+    "text": "① 인명 관련되는 물품(3년) : 의료장비, 엘리베이터, 에스컬레이터, 주차설비, 전동기 등"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 809,
+    "text": "② 시스템 장비(2년) : 수처리장비, 보일러, 소각로, 냉난방기, 송풍기, 선박,변전설비,역무자동화설비,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 810,
+    "text": "신호설비 등"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 811,
+    "text": "③ 그 외(1년) : 업체의 희망에 따라 더 긴 기간은 설정할 수 있음"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 812,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 813,
+    "text": "7.1 제품의 하자보증기간은 납품, 설치일로부터 1, 2, 3년간으로 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 814,
+    "text": "7.2 보증기간 내에 제작자의 설계 및 제작과정의 오류로 인하여 발생한 하자에 대하여는 제작자 부담으로 즉시 보수 및 교환하며, 사용자 잘못으로 인한 하자가 발생할 시 사용자의 부담으로 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 816,
+    "text": "8. 포장 및 표시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 817,
+    "text": "8.1 포장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 819,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 820,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 821,
+    "text": "○ 제품이 성능, 품질, 내구성 등에 문제가 발생되지 않도록 포장 재질, 사용량, 세부적인 포장방법 등을 명시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 822,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 823,
+    "text": "완제품은 화물차에 적재하여 운반 및 적재시 제품의 손상 및 유실을 방지하기 위하여 마대, 박스, 비닐보호막 등으로 포장한 후 현장에 반입한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 825,
+    "text": "8.2 표시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 827,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 828,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 829,
+    "text": "○ 표시사항, 표시장소, 표시방법 등을 충실히 작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 830,
+    "text": "○ 표시사항이 법정의무대상일 경우 해당 법률에 따름"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 831,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 832,
+    "text": "울타리는 각 제품마다 꼬리표를 부착하여 다음 각 항을 표시하여야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 833,
+    "text": "1) 품명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 834,
+    "text": "2) 종류"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 835,
+    "text": "3) 치수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 836,
+    "text": "4) 제조자명 또는 그 약호"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 837,
+    "text": "5) 제조연월"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 840,
+    "text": "9. 적용 자료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 842,
+    "text": "작성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 843,
+    "text": "방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 844,
+    "text": "○ 제품규격서를 작성하면서 인용되는 자료를 누락하지 않고 모두 기재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 845,
+    "text": "○ 인용규격은 최신버전으로 적용하고, 혹시 인용규격이 통·폐합되어 사용할 수 없는 규격일 경우 작성을 금할 것"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 846,
+    "text": "<작성예시>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 847,
+    "text": "다음의 자료는 이 규격의 적용을 위해 필수적이다. 발행연도가 표기된 자료는 인용된 판만을 적용하고, 발행연도가 표기되지 않은 자료는 최신판을 적용한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 849,
+    "text": "9.1 KS B 1002   6각 볼트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 850,
+    "text": "9.2 KS B 1012   6각 너트"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 851,
+    "text": "9.3 KS D 3503   일반 구조용 압연 강재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 852,
+    "text": "9.4 KS D 3536   기계구조용 스테인리스 강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 853,
+    "text": "9.5 KS D 3566   일반구조용 탄소강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 854,
+    "text": "9.6 KS D 3568   일반구조용 각형강관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 855,
+    "text": "9.7 KS D 6008   알루미늄 합금주물"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 856,
+    "text": "9.8 KS D 6759   알루미늄 및 알루미늄 합금 압출 형재"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 857,
+    "text": "9.9 KS F 2206   목재의 압축 시험 방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 858,
+    "text": "9.10 KS F 2208  목재의 휨 시험 방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 859,
+    "text": "9.11 KS F 2198  목재의 밀도 및 비중 측정방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 860,
+    "text": "9.12 KS F 2199  목재의 함수율 측정방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 861,
+    "text": "9.13 KS D 7040  조립식 울타리(금속제)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 862,
+    "text": "9.14 KS M ISO 2808 도료와 바니시-도막두께측정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 863,
+    "text": "9.15 KS D 9502  염수 분무 시험 방법(중성, 아세트산 및 캐스 분무 시험)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 864,
+    "text": "9.16 특허 제 10-1000000호 ~~~한 기술 (특허청)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 865,
+    "text": "9.17 실용신안 제 20-100000호 ~~~한 기술 (특허청)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 866,
+    "text": "9.18 PB12019-000   목재울타리 (한국산업기술시험원)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 867,
+    "text": "9.19 PB12019-000   금속제울타리 (한국산업기술시험원)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 868,
+    "text": "9.20 KMF 1002   디자인형울타리 단체표준 (한국금속울타리공업협동조합)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 869,
+    "text": "9.21 SPS-KOALCO-1698  난간 및 보행자용 방호울타리 (한국알루미늄공업협동조합연합회)"
+  }
+]

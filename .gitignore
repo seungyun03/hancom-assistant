@@ -1,0 +1,40 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+runtime/
+user_data/
+output/
+build/
+*.exe
+launcher_error.log
+
+# Local paperwork, purchase evidence, and account screenshots
+/*서류*/
+/*사진*/
+scripts/build_capstone_materials.py
+scripts/inspect_purchase_docs.py
+scripts/verify_capstone_materials.py
+scripts/simplify_purchase_list.py
+scripts/combine_evidence_hangul.py
+scripts/correct_evidence_screens.py
+
+# Distribution binaries, local profiles, caches and diagnostic logs
+dist/
+*.dpapi
+*.pyc
+*.pyo
+*.log
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.pem
+*.key
+*.pfx
+*.p12
+~$*
+
+# Machine-specific server administration
+scripts/lab_server.py
+scripts/deploy_online_payload.py

@@ -1,0 +1,1407 @@
+[
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 1,
+    "text": "붙임 1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 3,
+    "text": "정부 R&D 우수과제 트랙 세부 지원 내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 6,
+    "text": "1. 정부 R&D 우수과제 지원 트랙 개요"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 8,
+    "text": "□ 지원내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 10,
+    "text": "◦중소기업 R&D 지원 부처*가 추천한 정부 R&D 우수과제 수행 중소기업에게 사업화 소요 자금 보조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 12,
+    "text": "*｢중소기업 기술혁신 촉진법｣ 제13조 중소기업기술혁신지원제도(KOSBIR)에 따라 중소기업에게 R&D를 지원하고 실적을 제출하는 정부부처(’24년 기준 18개)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 14,
+    "text": "□ 지원규모 : 총 150억 원, 100개사 내외"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 16,
+    "text": "*지원규모는 신청 기업 수 및 기업신청 금액 등에 따라 조정될 수 있음"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 18,
+    "text": "□ 지원대상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 20,
+    "text": "◦｢중소기업기본법｣ 제2조에 따른 중소기업 중 아래의 요건을 모두 충족하는 과제(“사업화 대상과제”)를 주관연구기관으로 수행한 기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 22,
+    "text": "중소벤처기업부 등 18개 정부부처의 R&D 사업으로 지원받은 R&D 과제로서 개발종료일이 ‘24년 1월 1일 이후"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 25,
+    "text": "<KOSBIR 제도에 따라 중소기업에 R&D를 지원한 부처(‘24년 18개)>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 26,
+    "text": "①과학기술정보통신부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 27,
+    "text": "②행정안전부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 28,
+    "text": "③문화체육관광부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 29,
+    "text": "④농림축산식품부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 30,
+    "text": "⑤산업통상부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 31,
+    "text": "⑥보건복지부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 32,
+    "text": "⑦기후에너지환경부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 33,
+    "text": "⑧국토교통부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 34,
+    "text": "⑨해양수산부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 35,
+    "text": "⑩중소벤처기업부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 36,
+    "text": "⑪식품의약품안전처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 37,
+    "text": "⑫지식재산처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 38,
+    "text": "⑬방위사업청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 39,
+    "text": "⑭경찰청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 40,
+    "text": "⑮농촌진흥청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 41,
+    "text": "⑯산림청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 42,
+    "text": "⑰기상청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 43,
+    "text": "⑱해양경찰청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 45,
+    "text": "사업화 대상과제를 지원한 소관 정부부처가 해당 과제를 우수과제로 인정하여 중소벤처기업부에 추천"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 47,
+    "text": "*‘26년 2월 23일(월)까지 중소벤처기업부로 제출된 과제만 인정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 48,
+    "text": "□ 지원기간 및 한도 : 9개월(4월∼12월), 최대 1.5억 원 이내"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 50,
+    "text": "□ 국고 보조율 : 지원 대상 기업의 ‘24년 매출액에 따라 40∼60% 차등"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 52,
+    "text": "◦국고 보조율에 따른 기업 부담액의 30%까지 현물납부 가능"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 54,
+    "text": "*(예시) ‘24년 매출액이 150억원인 기업은 1.5억원 정부 보조금에 대응하여 1.5억원(보조율 50%) 부담, 이 중 4,500만원까지 현물납부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 57,
+    "text": "지원 기간"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 58,
+    "text": "지원 한도"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 59,
+    "text": "국고 보조율(‘24년 매출액 기준)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 60,
+    "text": "100억원 미만"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 61,
+    "text": "100~300억원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 62,
+    "text": "300억원 이상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 63,
+    "text": "9개월"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 64,
+    "text": "(4월~12월)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 65,
+    "text": "1.5억 원 이내"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 66,
+    "text": "60%"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 67,
+    "text": "50%"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 68,
+    "text": "40%"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 72,
+    "text": "2. 선정평가 방법 및 기준"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 75,
+    "text": "☞ 평가, 선정, 협약 등 절차는 신청 기업 수나 사업운영 환경 변화에 따라 조정될 수 있음"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 77,
+    "text": "☞선정평가의 각 단계는 사업화 대상과제를 추천한 정부부처 간 균형을 고려하여 지원 대상 기업을 선정할 예정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 79,
+    "text": "☞ 집행기관 : 중소기업기술정보진흥원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 86,
+    "text": "혁신역량 평가"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 88,
+    "text": "사업화 로드맵"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 89,
+    "text": "평가"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 95,
+    "text": ""
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 96,
+    "text": ""
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 97,
+    "text": ""
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 99,
+    "text": "사업화 대상과제 추천"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 101,
+    "text": "지원 신청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 102,
+    "text": "집행기관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 104,
+    "text": "사업화 전담기관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 105,
+    "text": "지원대상 확정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 106,
+    "text": ""
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 112,
+    "text": "18개 정부부처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 114,
+    "text": "중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 115,
+    "text": ""
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 116,
+    "text": "신청 요건 검토"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 117,
+    "text": ""
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 118,
+    "text": "중소벤처기업부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 128,
+    "text": "집행기관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 133,
+    "text": "□ 신청 요건 검토"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 135,
+    "text": "◦지원 신청 기업이 중소기업기술개발사업 종합관리시스템*에 입력한 정보 및 신청서류를 토대로 지원 자격, 제외사항 등 확인"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 137,
+    "text": "* www.smtech.go.kr"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 139,
+    "text": "-신청 제한 및 지원 제외사항은 시행계획 공고 [붙임 5] 참고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 140,
+    "text": "□ 기업 혁신역량 평가"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 142,
+    "text": "◦기술분야별 산․학․연 전문가 5인으로 평가단을 구성하여 지원 신청 기업의 사업화 추진 기반, 역량, 중장기 전략 등을 서면으로 심사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 144,
+    "text": "◦평가위원 5인이 위원별 100점 만점으로 부여한 점수 중 최고·최저를 제외한 3명의 평균 점수에 가점*을 반영하여 혁신역량 평점을 산출"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 146,
+    "text": "*가점 항목 및 확인방법은 [참고1] 확인"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 148,
+    "text": "◦혁신역량 평점 순서대로 150개사를 선정하여 사업화 로드맵 평가 진행"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 151,
+    "text": "+ 가점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 152,
+    "text": "혁신역량 평점 ="
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 153,
+    "text": "서면평가 점수합계 - ( 최고점수 + 최저점수 )"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 154,
+    "text": "평가위원 수 - 2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 156,
+    "text": "□ 사업화 로드맵 평가"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 158,
+    "text": "◦사업화 전담기관이 지원 신청 기업의 발표를 평가하여 해당 기업이 작성한 사업화 로드맵의 타당성, 지원 적정성, 실현가능성 등을 심사"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 160,
+    "text": "-평가 대상 기업의 발표와 질의응답을 기업당 40분 내외 진행"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 162,
+    "text": "◦각 기업에 대해 사업화 전담기관(3개 선정 예정)별로 100점 만점으로 점수를 부여하고, 평균 점수를 최종 평점으로 산출"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 164,
+    "text": "□ 지원대상 확정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 166,
+    "text": "◦사업화 로드맵 평가 결과 산출된 최종 평점과 사업화 대상과제를 추천한 정부부처 간 균형을 고려하여 지원 대상 100개사를 확정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 168,
+    "text": "□ 협약체결"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 170,
+    "text": "◦지원 대상으로 최종 확정된 기업은 집행기관 및 해당 기업에 대해 사업화 진단·처방을 담당할 사업화 전담기관과 협약을 체결"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 172,
+    "text": "-각 기업별 사업화 전담기관 배정은 선정평가 종료 후 집행기관, 사업화 전담기관 및 지원 대상 기업이 협의하여 결정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 174,
+    "text": "3. 사업 수행"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 176,
+    "text": "□ 사업화 진단·처방"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 178,
+    "text": "◦지원 대상으로 선정된 기업과 협약을 체결한 사업화 전담기관이 해당 기업의 사업화 로드맵을 진단하여 사업화 프로그램을 처방"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 180,
+    "text": "◦사업화 진단·처방 비용은 정부와 처방받은 기업이 분담"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 182,
+    "text": "□ 사업화 프로그램 보조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 184,
+    "text": "◦지원 대상 기업은 처방된 프로그램에 따라 ’26년 4월 1일부터 ‘26년 12월 31일까지 사업화 서비스 구매"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 186,
+    "text": "◦지원 대상 기업이 사업화 서비스 구매 시 해당 기업의 ’24년 매출액에 의한 보조율*에 따라 매칭하여 최대 1.5억원까지 보조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 188,
+    "text": "*매출 구간별 보조율 : 100억원 미만 60%, 100~300억원 50%, 300억원 이상 40%"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 192,
+    "text": "단계"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 193,
+    "text": "내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 194,
+    "text": "①우수과제 추천"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 195,
+    "text": "▸중소기업 R&D 지원 부처가 R&D 우수과제 수행 중소기업을 추천"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 196,
+    "text": "②지원 신청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 197,
+    "text": "▸추천 받은 중소기업은 중기부로 기술사업화 패키지 지원 신청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 198,
+    "text": "③지원 대상 선정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 199,
+    "text": "▸신청 기업의 혁신역량, 사업화 로드맵 등을 평가하여 지원 대상 선정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 200,
+    "text": "④진단·처방"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 201,
+    "text": "▸지원 대상으로 선정된 기업에 사업화 전담기관이 사업화 프로그램 처방"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 202,
+    "text": "⑤서비스 구매"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 203,
+    "text": "▸처방받은 중소기업은 처방에 따라 사업화 서비스 구매"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 204,
+    "text": "⑥구매 비용 보조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 205,
+    "text": "▸사업화 처방에 따라 서비스 구매 시 구매 비용을 매칭하여 보조"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 206,
+    "text": "⑦서비스 제공"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 207,
+    "text": "▸서비스 공급기업은 사업화 서비스 구매 기업에게 서비스 제공"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 209,
+    "text": "4. 신청 방법"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 212,
+    "text": "☞접수 마감일에는 접속이 원활하지 않을 수 있으므로 마감일 2~3일 이전에 사업 신청을 미리 진행하는 것을 권장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 214,
+    "text": "☞온라인 신청서 작성 이후 ‘제출완료’ 버튼을 클릭해야 최종 접수가 완료되며, 접수 마감일 18시까지 최종 접수가 완료된 기업에 한해 평가 진행"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 216,
+    "text": "☞ 온라인 신청만 가능하고, 접수된 사업계획서 등 일체 내용은 수정 및 삭제 불가"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 218,
+    "text": "☞ 모든 서류는 접수마감일 기준 유효한 경우에 한하여 인정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 220,
+    "text": "□ 신청 접수 기간 : ’26년 2월 24일(화) ∼ 3월 13일(금), 18:00까지"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 222,
+    "text": "□ 신청 방법 : 중소기업기술개발사업 종합관리시스템* 온라인 신청"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 224,
+    "text": "*www.smtech.go.kr"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 226,
+    "text": "□ 제출 서류"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 229,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 230,
+    "text": "서 식 명"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 231,
+    "text": "제출서류"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 232,
+    "text": "수집서류*"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 233,
+    "text": "필수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 234,
+    "text": "해당시"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 235,
+    "text": "공통"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 236,
+    "text": "기술사업화 패키지 사업계획서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 237,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 240,
+    "text": "신용상태 조회·정보 활용 동의서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 241,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 244,
+    "text": "개인정보 수집·이용 동의서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 245,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 248,
+    "text": "사업자등록증 또는 법인등기부등본"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 249,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 252,
+    "text": "최근년도 결산 재무제표**"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 253,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 256,
+    "text": "중소기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 259,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 260,
+    "text": "가점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 261,
+    "text": "여성기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 263,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 265,
+    "text": "장애인기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 268,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 269,
+    "text": "ESG 우수 중소기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 271,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 273,
+    "text": "벤처기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 276,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 277,
+    "text": "기술혁신형 중소기업 인증서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 280,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 281,
+    "text": "경영혁신형 중소기업 인증서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 284,
+    "text": "O"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 286,
+    "text": "*중소벤처기업부 및 중소기업기술정보진흥원에서 신청 요건 검토 및 가점 여부 확인을 위해 타 행정시스템으로부터 수집하는 서류(신청 시 제출할 필요 없음)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 288,
+    "text": "**접수마감일 현재 관할 세무서에 신고된 ‘25년 재무제표증명원(홈택스) 및 신용조사 결과를 근거로 신청 요건을 판단하되, 전년도 결산이 종료되지 않아 신고를 하지 못한 경우 관할 세무서에 신고된 ’24년 재무제표증명원을 적용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 290,
+    "text": "5. 문의처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 292,
+    "text": "□ 사업안내"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 295,
+    "text": "담당기관(부서)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 296,
+    "text": "문의사항"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 297,
+    "text": "문의처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 298,
+    "text": "중소벤처기업부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 299,
+    "text": "(기술개발과)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 300,
+    "text": "시행계획 공고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 301,
+    "text": "☎중소기업 통합콜센터"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 302,
+    "text": "(국번없이) 1357"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 304,
+    "text": " tcp@tipa.or.kr"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 305,
+    "text": "중소기업기술정보진흥원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 306,
+    "text": "(성과확산실)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 307,
+    "text": "신청ㆍ접수,"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 308,
+    "text": "신청서 작성, 평가일정 등"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 316,
+    "text": "참고1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 318,
+    "text": "가점 항목 및 확인방법(증빙서류)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 321,
+    "text": "분야"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 322,
+    "text": "우대사항"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 323,
+    "text": "가점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 324,
+    "text": "확인방법 (증빙서류)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 325,
+    "text": "성과창출"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 326,
+    "text": "강화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 327,
+    "text": "(최대 2점)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 328,
+    "text": "‣벤처확인기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 329,
+    "text": "2점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 330,
+    "text": "벤처기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 331,
+    "text": "‣기술혁신형 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 332,
+    "text": "2점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 333,
+    "text": "기술혁신형 중소기업 인증서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 334,
+    "text": "‣경영혁신형 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 335,
+    "text": "2점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 336,
+    "text": "경영혁신형 중소기업 인증서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 337,
+    "text": "생태계"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 338,
+    "text": "보완"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 339,
+    "text": "(최대 2점)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 340,
+    "text": "‣여성기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 341,
+    "text": "1점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 342,
+    "text": "여성기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 343,
+    "text": "‣장애인기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 344,
+    "text": "1점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 345,
+    "text": "장애인기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 346,
+    "text": "‣비수도권* 소재 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 347,
+    "text": "*서울, 경기, 인천을 제외한 지방자치단체"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 348,
+    "text": "1점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 349,
+    "text": "사업장 주소 확인이 가능한 서류"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 350,
+    "text": "(사업자등록증, 법인등기부등본 등)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 351,
+    "text": "ESG"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 352,
+    "text": "‣ESG 우수 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 353,
+    "text": "1점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 354,
+    "text": "ESG 우수 중소기업 확인서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 356,
+    "text": "참고2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 358,
+    "text": "기업 혁신역량 및 사업화 로드맵 평가 항목"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 360,
+    "text": "□ 기업 혁신역량 평가(서면평가)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 363,
+    "text": "<기업 혁신역량 평가 주요 항목(안)>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 364,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 365,
+    "text": "평가요소"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 366,
+    "text": "배점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 367,
+    "text": "사업화 추진 기반"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 368,
+    "text": "(35)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 369,
+    "text": "‣사업화 추진 조직·인력 구성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 370,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 371,
+    "text": "‣고객, 수요처, 생산 설비, 지식재산권 등 현황"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 372,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 373,
+    "text": "‣재무안정성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 374,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 375,
+    "text": "사업화 추진 및"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 376,
+    "text": "자원 확보 역량"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 377,
+    "text": "(45)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 378,
+    "text": "‣기업, 대표 및 핵심 인력의 사업화·시장 대응 활동 실적"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 379,
+    "text": "* 성공·실패·중단 여부를 모두 포함"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 380,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 381,
+    "text": "‣공동연구기관, 대·중견기업 등과의 협업 성과"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 382,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 383,
+    "text": "‣투·융자 등 외부자금 유치 이력"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 384,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 385,
+    "text": "전략·방향 정합성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 386,
+    "text": "(20)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 387,
+    "text": "‣사업화 아이템과 기업 성장 전략의 일관성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 388,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 389,
+    "text": "‣중장기 성장 전략의 존재 여부 및 현실성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 390,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 391,
+    "text": "합계"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 392,
+    "text": "100"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 394,
+    "text": "□ 사업화 로드맵 평가(대면평가)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 397,
+    "text": "<사업화 로드맵 평가 주요 항목(안)>"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 398,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 399,
+    "text": "평가요소"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 400,
+    "text": "배점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 401,
+    "text": "사업화 로드맵의 타당성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 402,
+    "text": "(25)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 403,
+    "text": "‣사업화 로드맵의 구체성·일관성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 404,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 405,
+    "text": "‣사업화 대상과제의 기술성숙도 등 적합 여부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 406,
+    "text": "5"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 407,
+    "text": "‣사업화 대상과제와 사업화 로드맵의 연계성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 408,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 409,
+    "text": "사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 410,
+    "text": "지원 적정성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 411,
+    "text": "(30)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 412,
+    "text": "‣사업화 대상과제의 기술사장 방지 필요성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 413,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 414,
+    "text": "‣사업아이템이 기업 성장에 미칠 영향"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 415,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 416,
+    "text": "‣사업아이템의 기술·산업 파급효과"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 417,
+    "text": "5"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 418,
+    "text": "사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 419,
+    "text": "실현가능성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 420,
+    "text": "(35)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 421,
+    "text": "‣사업화 로드맵과 실제 기업 상황 간 정합성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 422,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 423,
+    "text": "‣주요 리스크 인식 및 대응 전략"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 424,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 425,
+    "text": "‣사업화 전담기관과의 협업 계획"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 426,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 427,
+    "text": "자원 관리 계획"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 428,
+    "text": "(10)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 429,
+    "text": "‣자금집행계획의 적정성"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 430,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 431,
+    "text": "합계"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 432,
+    "text": "100"
+  }
+]

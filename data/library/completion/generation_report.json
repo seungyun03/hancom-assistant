@@ -1,0 +1,21 @@
+{
+  "topics": 12,
+  "generated": 1200,
+  "counts": {
+    "d50b3dbf426664f4": 100,
+    "dc939666aef2a807": 100,
+    "01891366108f9552": 100,
+    "043d2110525ed20d": 100,
+    "65539d9be7b97c60": 100,
+    "2a7a1c2138644076": 100,
+    "02196fe70f71a847": 100,
+    "09bf2f78fdfda133": 100,
+    "291a744c8e219cd4": 100,
+    "9e7c2997788f0e12": 100,
+    "60e4a47e4449b849": 100,
+    "6d5d9641e1c9284e": 100
+  },
+  "source_conditioned": true,
+  "verified_facts": false,
+  "method": "controlled templates; local model trial rejected for instruction-like outputs"
+}

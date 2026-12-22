@@ -1,0 +1,9 @@
+{
+  "source_units": 1177,
+  "original_candidates": 1177,
+  "augmented_candidates": 1212,
+  "linked_candidates_per_source": 100,
+  "total_links": 117700,
+  "method": "conservative lexical variants + source-topic controlled templates + semantic neighbours",
+  "note": "100 linked expressions per source; not 100 verified synonyms or factual examples. Guidance is indexed but excluded from insertion."
+}

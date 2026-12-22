@@ -1,0 +1,24 @@
+{
+  "period": [
+    "2024-01-01",
+    "2026-12-07"
+  ],
+  "department": "기술개발과",
+  "api_totals": {
+    "사업공고": 1011,
+    "보도자료": 1828
+  },
+  "metadata_count": 2839,
+  "selected_posts": 111,
+  "hwpx_attachments": 177,
+  "validated": 177,
+  "failed": 0,
+  "unique_sha256": 169,
+  "bytes": 78733478,
+  "skipped_attachments": 79,
+  "limitations": [
+    "ZIP and HWP attachments not processed",
+    "No template classification or RAG indexing yet",
+    "Paragraph extraction retains section/index but is not a table-aware RAG representation"
+  ]
+}

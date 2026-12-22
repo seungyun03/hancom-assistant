@@ -1,0 +1,372 @@
+[
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 3,
+    "text": "보도자료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 6,
+    "text": "보도시점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 7,
+    "text": "(지  면) 1.20.(월) 조간"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 8,
+    "text": "(인터넷) 1.19.(일) 12:00"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 12,
+    "text": "중기부, ’25년 산학연 협력R&D 451억원 신규 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 13,
+    "text": "- 2025년도 산학연 Collabo R&D사업 시행계획 공고 -"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 14,
+    "text": "- ’25년 신규 도입된 ‘컨소시엄형 과제’ 1단계 예비연구 100억원 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 16,
+    "text": "- ‘일반형 과제’ 1단계 예비연구, 2단계 사업화R&D 351억원 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 18,
+    "text": "중소벤처기업부(장관 오영주, 이하 중기부)는 20일(월) ‘2025년도 산학연 Collabo R&D 시행계획’을 공고한다고 밝혔다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 20,
+    "text": "산학연 Collabo R&D는 2018년도에 예비타당성 조사를 통과해 2019년부터 2028년까지 10년간 총 사업비 3,770억 원(국비)으로 운영되는 중기부의 대표적인 산‧학‧연 협력 기술개발사업이다. 1단계 예비연구와 2단계 사업화 R&D로 나누어 지원하며, 1단계 예비연구를 8개월간 완료한 과제 중 우수한 과제를 대상으로, 2단계 사업화 R&D를 24개월간 지원한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 22,
+    "text": "’19년부터 ’24년까지 총 1,945개 과제에 대해 2,120억원을 지원하였으며, ‘22년 기술개발을 완료한 119개 과제의 누적성과(’20~’23)를 조사한 결과, 매출 244억원, 수출 39억원, 신규고용 756명, 특허출원·등록 228건을 달성한 것으로 나타났다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 24,
+    "text": "’24년까지는 ‘일반형 과제’를 통해 중소기업이 1개의 대학 또는 연구기관과 자유공모 과제를 수행할 수 있었다. 올해부터는 ‘컨소시엄형 과제’를 추가 도입하여 중소기업과 복수의 대학·연구기관간 협력을 통해 국가전략기술분야와 레전드50+ 등의 지역전략분야를 집중 육성할 계획이다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 26,
+    "text": "컨소시엄형 과제는 중소기업·대학·연구기관이 컨소시엄을 구성하여 최소 2개에서 최대 4개의 세부과제를 구성‧수행하는 방식으로 이루어진다. 또한, 각 세부과제의 기술개발을 통해 도출된 결과물은 개별적으로 사업화·제품화가 가능하면서도 타 세부과제와 상호 연계가 가능하도록 컨소시엄을 구성해야 한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 29,
+    "text": "< ’25 산학연 Collabo R&D 과제 유형 >"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 30,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 32,
+    "text": "일반형 과제"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 34,
+    "text": "컨소시엄형 과제"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 35,
+    "text": "과제유형"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 36,
+    "text": "· 개별과제(1:1 협력)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 37,
+    "text": "· 개별과제의 묶음 과제(多:多 협력)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 40,
+    "text": "과제1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 42,
+    "text": "과제2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 44,
+    "text": "과제N"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 45,
+    "text": "주관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 46,
+    "text": "(기업A)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 48,
+    "text": "주관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 49,
+    "text": "(기업B)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 51,
+    "text": "주관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 52,
+    "text": "(기업C)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 53,
+    "text": "공동"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 54,
+    "text": "(대학D)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 56,
+    "text": "공동"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 57,
+    "text": "(대학E)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 59,
+    "text": "공동"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 60,
+    "text": "(연구소F)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 66,
+    "text": "컨소시엄형 과제"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 85,
+    "text": "세부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 86,
+    "text": "과제1"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 88,
+    "text": "세부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 89,
+    "text": "과제2"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 91,
+    "text": "세부"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 92,
+    "text": "과제N"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 97,
+    "text": "주관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 98,
+    "text": "(기업A)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 100,
+    "text": "주관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 101,
+    "text": "(기업B)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 103,
+    "text": "주관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 104,
+    "text": "(기업C)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 109,
+    "text": "공동"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 110,
+    "text": "(대학D)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 112,
+    "text": "공동"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 113,
+    "text": "(대학E)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 115,
+    "text": "공동"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 116,
+    "text": "(연구소F)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 124,
+    "text": "분야"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 126,
+    "text": "· 제한 없음"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 128,
+    "text": "· 국가전략기술, 지역전략분야(레전드50+ 등)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 130,
+    "text": "아울러, 세부과제를 이끄는 총괄기관이 중소기업인 경우에 한해, 해당 중소기업은 컨소시엄 내 세부과제를 2개까지 주관연구개발기관으로 신청 가능하다. 또한, 컨소시엄형 과제는 일반형 과제와 달리 1단계 예비연구 완료 후, 신청과제 간 상대평가가 아닌 절대평가를 통해 평가 결과가 일정 점수를 상회시 2단계 사업화R&D 지원 과제로 선정한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 132,
+    "text": "올해는 최소 50개에서 최대 100개의 컨소시엄형 과제에 100억원을 지원할 계획이다. 각 컨소시엄은 컨소시엄의 목적에 맞게 지정된 분야 내에서 세부과제수(2~4개), 기술개발계획 등을 자유롭게 기획하여 신청할 수 있다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 134,
+    "text": "한편, 컨소시엄형 과제가 아닌 일반형 과제의 시행계획은 23일 공고할 예정으로, 일반형 과제는 1단계 예비연구 414개 과제, 2단계 사업화R&D 148개 과제에 총 351억원을 지원한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 136,
+    "text": "2단계 사업화R&D 과제는 ’23~’24년 1단계 예비연구를 수행하여 완료한 과제에 한해 신청할 수 있다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 138,
+    "text": "중기부 박용순 기술혁신정책관은 “컨소시엄형 과제 신설을 통해 중소기업의 다양한 협력 기술개발 수요가 충족될 것으로 기대된다”면서, “중소기업과 대학·연구기관의 협업이 중소기업 성장과 국가전략기술 분야의 발전으로 이어질 수 있도록 적극 지원할 계획”이라고 밝혔다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 140,
+    "text": "‘25년도 산학연 Collabo R&D사업의 지원을 희망하는 중소벤처기업, 대학 및 연구기관은 컨소시엄형 과제는 2월 4일부터 2월 27일 18시까지, 일반형 과제는 2월 4일부터 2월 24일 18시까지 범부처통합연구지원시스템 누리집(www.iris.go.kr)을 통해 온라인으로 신청할 수 있으며, 자세한 내용은 공고문을 통해 확인할 수 있다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 143,
+    "text": "담당 부서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 144,
+    "text": "기술혁신정책관실"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 145,
+    "text": "기술개발과"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 146,
+    "text": "책임자"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 147,
+    "text": "과  장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 148,
+    "text": "송제훈"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 149,
+    "text": "(044-204-7760)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 150,
+    "text": "담당자"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 151,
+    "text": "사무관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 152,
+    "text": "김윤정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 153,
+    "text": "(044-204-7765)"
+  }
+]

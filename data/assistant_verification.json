@@ -1,0 +1,46 @@
+[
+  {
+    "name": "suggestion_visible",
+    "passed": true
+  },
+  {
+    "name": "ghost_visible_at_caret",
+    "passed": true
+  },
+  {
+    "name": "preview_does_not_modify_document",
+    "passed": true
+  },
+  {
+    "name": "overlay_does_not_take_focus",
+    "passed": true
+  },
+  {
+    "name": "real_tab_inserts_once",
+    "passed": true
+  },
+  {
+    "name": "escape_stays_dismissed",
+    "passed": true
+  },
+  {
+    "name": "tab_without_suggestion_passes_through",
+    "passed": true
+  },
+  {
+    "name": "cursor_move_invalidates",
+    "passed": true
+  },
+  {
+    "name": "focus_loss_hides_suggestion",
+    "passed": true
+  },
+  {
+    "name": "shift_tab_does_not_accept",
+    "passed": true
+  },
+  {
+    "name": "stale_response_rejected",
+    "passed": true
+  }
+]

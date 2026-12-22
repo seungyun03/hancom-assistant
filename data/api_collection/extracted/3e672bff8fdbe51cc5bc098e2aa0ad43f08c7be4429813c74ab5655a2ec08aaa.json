@@ -1,0 +1,547 @@
+[
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 3,
+    "text": "보도자료"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 6,
+    "text": "보도시점"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 7,
+    "text": "1.12.(월) 석간 < 1.12.(월) 06:00 >"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 9,
+    "text": "중기부, 기술사업화 전용 R&D 신설…"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 10,
+    "text": "‘기획(검증)-R&D-상용화’ 전주기 지원 강화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 11,
+    "text": "- 2026년 상반기(1차) 민관공동기술사업화(R&D) 신규과제 모집 공고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 12,
+    "text": "- 401억원 규모, 294개 과제 지원… 시장진입 가속화 및 민관 협력 강화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 14,
+    "text": "중소벤처기업부(장관 한성숙, 이하 중기부)는 중소기업의 기술사업화 촉진을 위한 ｢2026년 민관공동기술사업화(R&D) 1차 시행계획｣을 12일(월)  공고하고, 1월 29일(목)부터 2월 12일(목)까지 참여 기업을 모집한다고 밝혔다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 16,
+    "text": "이번 사업은 기존 중소기업기술혁신개발사업 내 분산되어 있던 기술이전 및 구매연계 과제를 ‘민관공동기술사업화(R&D)’로 통합·신설한 것으로, 공공기술의 민간 이전과 수요 기반의 R&D를 정합성 있게 연결하여 중소기업의 사업화 성공률을 높이는 데 목적이 있다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 18,
+    "text": "2026년 상반기 1차 지원 규모는 총 401억원 내외로, 294개 과제를 선정한다. 세부적으로는 기술이전사업화(1단계 PoC·PoM)에 200억원(200개), 구매연계·상생협력에 201억원(94개)이 투입된다. 이후 별도 공고를 통해 TRL점프업 및 구매연계 과제 지원을 추가적으로 추진할 예정이다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 20,
+    "text": "* TRL : Technology Readiness Level(기술성숙도)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 22,
+    "text": "< 참고 : 민관공동기술사업화(R&D) 1차 지원 유형 및 지원과제수 >"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 24,
+    "text": "내역사업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 25,
+    "text": "1차 지원규모(개)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 26,
+    "text": "공모유형"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 27,
+    "text": "기술이전사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 28,
+    "text": "200"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 29,
+    "text": "자유공모"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 30,
+    "text": "구매연계·"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 31,
+    "text": "상생협력"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 32,
+    "text": "구매연계"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 33,
+    "text": "국내수요처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 34,
+    "text": "44"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 35,
+    "text": "해외수요처"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 36,
+    "text": "15"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 37,
+    "text": "조달혁신"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 38,
+    "text": "10"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 39,
+    "text": "상생협력"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 40,
+    "text": "25"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 42,
+    "text": "주요 지원 분야 중 ‘기술이전사업화’는 공공연구기관의 우수 기술을 이전받은 중소기업의 연구개발을 지원하는 사업이다. 올해부터는 ‘한국형 STTR’ 모델을 도입해 단계별 지원 구조로 고도화했다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 44,
+    "text": "기술이전사업화는 중소기업의 사업화 실적 제고를 위해 2단계로 구성된 과제로 2026년에는 1단계(PoC·PoM)를 통해 기술 및 시장 검증을 지원하고, 내년부터는 1단계 수행기업 중 우수 성과 과제를 선별해 2단계 사업화 R&D를 연계 지원한다. 또한 업무지원기관을 통해 기술개발전략 수립부터 기술자문, 실증까지 전주기 맞춤형 프로그램을 운영한다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 46,
+    "text": "< 참고 : 기술이전사업화 지원내용 >"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 48,
+    "text": "구분"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 49,
+    "text": "지원내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 50,
+    "text": "1단계 PoC·PoM"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 51,
+    "text": "(‘26년 지원)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 52,
+    "text": "- (PoC) 기술 분석, 지적재산 전략분석, 기술 개념 구체화 및 개발 방법, 목표치 고도화 등"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 53,
+    "text": "- (PoM) 국내·외 시장 분석, 경제성 분석, 사업화 전략 수립 등"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 54,
+    "text": "- (IP-R&D) 기술 전·후방 IP 융합 전략, 권리관계 조율 등 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 55,
+    "text": "2단계 사업화R&D"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 56,
+    "text": "(‘27년 지원)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 57,
+    "text": "기술개발 및 실증"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 59,
+    "text": "‘구매연계·상생협력’은 수요처나 투자기업의 요구에 따라 기술개발을 수행하는 과제를 지원하며, 대기업 및 공공기관과의 상생협력을 통한 상용화에 방점을 둔다. 특히 올해는 과제 완료 후 성실히 구매를 이행한 수요처가 재참여 시 가점을 부여하고, 구매 의무 기간을 5년에서 3년으로 단축해 기술 개발 성과가 실제 매출로 이어지는 속도를 높이도록 제도를 개선했다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 61,
+    "text": "참여를 희망하는 기업은 1월 29일(목)부터 2월 12일(목) 18시까지 범부처통합연구지원시스템(IRIS) 누리집(www.iris.go.kr)을 통해 온라인으로 신청하면 된다. 상세 내용은 중소벤처기업부 누리집(www.mss.go.kr) 공고문을 통해 확인할 수 있다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 63,
+    "text": "황영호 기술혁신정책관은 “민관공동기술사업화R&D는 기획 단계부터 시장진출까지 전 과정을 연결해, 중소기업의 기술이 실제 매출과 판로로 이어지도록 설계된 사업”이라며, “특히, 1단계(PoC·PoM)를 통해 초기 검증을 밀도 있게 지원하고, 우수과제는 2단계(사업화 R&D)로 연계해 중소기업의 기술사업화 성과를 극대화할 수 있도록 뒷받침하겠다”고 밝혔다."
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 66,
+    "text": "담당 부서"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 67,
+    "text": "기술혁신정책관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 68,
+    "text": "기술개발과"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 69,
+    "text": "책임자"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 70,
+    "text": "과  장"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 71,
+    "text": "송제훈"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 72,
+    "text": "(044-204-7760)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 73,
+    "text": "담당자"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 74,
+    "text": "사무관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 75,
+    "text": "강종욱"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 76,
+    "text": "(044-204-7763)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 77,
+    "text": "담당자"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 78,
+    "text": "주무관"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 79,
+    "text": "연응철"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 80,
+    "text": "(044-204-7770)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 82,
+    "text": "참고"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 84,
+    "text": "민관공동기술사업화(R&D) 개요"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 86,
+    "text": "□ 사업목적 : 기획부터 시장진출까지 민관 협력형 기술사업화 전주기 지원을 통한 공급-수요간 기술성숙도 간극 최소화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 88,
+    "text": "□ 지원대상 : (공통) 중소기업기본법 제2조에 따른 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 91,
+    "text": "내역사업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 92,
+    "text": "지원대상"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 93,
+    "text": "기술이전사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 94,
+    "text": "공공기술을 이전받아 후속 상용화 기술개발을 하고자 하는 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 95,
+    "text": "TRL점프업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 96,
+    "text": "공공기술을 이전받아 후속 상용화 기술개발을 하고자 하는 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 97,
+    "text": "구매연계·상생협력"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 98,
+    "text": "수요처 및 투자기업이 구매 또는 투자의사를 밝히고 개발을 제안한 중소기업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 100,
+    "text": "□ 지원내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 102,
+    "text": "◦ 공급-수요간 기술성숙도 간극 최소화를 위해 기획부터 시장진출까지 민관 협력형 기술사업화 전주기 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 105,
+    "text": "내역사업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 106,
+    "text": "지원내용"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 107,
+    "text": "기술이전사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 108,
+    "text": "대학·출연연 등 공공연구기관에서 개발된 우수 기술을 역량있는 중소기업이 이전받아 사업화를 위한 연구개발 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 109,
+    "text": "TRL점프업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 110,
+    "text": "전략기술분야 실험실 단계의 고난도 기술을 기술성숙도(TRL) 향상하여 사업화하기 위한 산·학·연 공동* 연구개발 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 112,
+    "text": "* 2단계 R&D 수행 시 주관연구개발기관에 기술을 이전해주는 공공 연구기관·대학 등과 공동R&D 필수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 113,
+    "text": "구매연계·상생협력"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 114,
+    "text": "- 수요처 및 투자기업이 구매 또는 투자 의사를 밝히고 개발을 제안한 과제에 대해 중소기업의 기술개발자금 지원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 116,
+    "text": "< 기술이전사업화·TRL점프업 지원내용 >"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 118,
+    "text": "기술이전사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 119,
+    "text": "·"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 120,
+    "text": "TRL점프업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 122,
+    "text": "1단계(‘26년 지원)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 124,
+    "text": "2단계(‘27년 지원)"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 125,
+    "text": "PoC·PoM"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 126,
+    "text": "사업화R&D"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 128,
+    "text": "* 기술이전사업화·TRL점프업은 ‘27년 2단계 사업화R&D 과제 선정 시 공공기술거래플랫폼을 통해 기술이전 계약 체결 필수"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 130,
+    "text": "** ‘26년 기술이전사업화/TRL점프업 내역사업은 1단계(PoC·PoM)만 지원, ’27년 1단계 수행 완료 과제를 대상으로 우수과제를 선정(경쟁방식(2:1))·2단계(사업화R&D) 지원 예정"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 132,
+    "text": "□ 지원조건"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 135,
+    "text": "내역사업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 136,
+    "text": "개발기간 및 지원한도"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 137,
+    "text": "정부지원 연구개발비"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 138,
+    "text": "지원한도"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 139,
+    "text": "지원방식"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 140,
+    "text": "기술이전사업화"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 141,
+    "text": "(1단계) 최대 9개월, 1억원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 142,
+    "text": "(2단계) 최대 2년, 10억원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 143,
+    "text": "75% 이내"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 144,
+    "text": "자유공모"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 145,
+    "text": "TRL점프업"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 146,
+    "text": "지정공모"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 147,
+    "text": "구매연계·상생협력"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 148,
+    "text": "최대 2년, 6억원"
+  },
+  {
+    "section": "Contents/section0.xml",
+    "paragraph_index": 149,
+    "text": "자유, 지정공모"
+  }
+]
