@@ -58,8 +58,11 @@ Windows 10/11 64비트와 Windows용 한컴 한글이 필요합니다. Python·O
         raise RuntimeError('Release already published; refusing to replace assets.')
     upload=release['upload_url'].split('{')[0]
     existing_assets=call('GET',release['assets_url'])
+    def asset_name(path):
+        return 'INSTALL.txt' if path.name=='설치안내.txt' else path.name
     def upload_one(path):
-        existing=next((a for a in existing_assets if a['name']==path.name),None)
+        name=asset_name(path)
+        existing=next((a for a in existing_assets if a['name']==name),None)
         digest='sha256:'+verified[path.name]
         if existing and existing.get('digest')==digest and existing['size']==path.stat().st_size:
             print('Already verified:',path.name,flush=True);return
@@ -75,7 +78,7 @@ Windows 10/11 64비트와 Windows용 한컴 한글이 필요합니다. Python·O
                     watcher=threading.Thread(target=progress,daemon=True);watcher.start()
                     print('Uploading',path.name,'bytes',path.stat().st_size,flush=True)
                     try:
-                        asset=call('POST',upload,params={'name':path.name},data=stream,
+                        asset=call('POST',upload,params={'name':name},data=stream,
                             headers={'Content-Type':'application/octet-stream','Content-Length':str(path.stat().st_size)})
                     finally:done.set();watcher.join()
                 assert asset['size']==path.stat().st_size
@@ -84,12 +87,14 @@ Windows 10/11 64비트와 Windows용 한컴 한글이 필요합니다. Python·O
             except Exception as exc:
                 print('Upload attempt failed:',path.name,type(exc).__name__,str(exc)[:250],flush=True)
                 if attempt==2:raise
-                duplicate=next((a for a in call('GET',release['assets_url']) if a['name']==path.name),None)
+                duplicate=next((a for a in call('GET',release['assets_url']) if a['name']==name),None)
+                if duplicate and duplicate.get('digest')==digest and duplicate['size']==path.stat().st_size:
+                    print('Uploaded and hash verified:',path.name,flush=True);return
                 if duplicate:call('DELETE',duplicate['url'])
     with ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(upload_one,assets))
     final_assets=call('GET',release['assets_url'])
-    assert all(any(a['name']==p.name and a.get('digest')=='sha256:'+verified[p.name] for a in final_assets) for p in assets)
+    assert all(any(a['name']==asset_name(p) and a.get('digest')=='sha256:'+verified[p.name] for a in final_assets) for p in assets)
     published=call('PATCH',release['url'],json={'draft':False,'body':body})
     print('PUBLISHED',published['html_url'],flush=True)
 
